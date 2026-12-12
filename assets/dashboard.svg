@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img"><title>Public GitHub engineering dashboard</title><rect width="1000" height="180" rx="14" fill="#0b1420"/><text x="25" y="30" fill="#b8fb6d" font-size="14" font-family="monospace">PUBLIC ENGINEERING SIGNAL / 2026-12-12</text><rect x="24" y="49" width="232" height="108" rx="10" fill="#111f2e" stroke="#2d4454"/><text x="37" y="78" fill="#a9c5d2" font-family="monospace" font-size="12">PUBLIC REPOSITORIES</text><text x="37" y="132" fill="#f0f6ff" font-family="sans-serif" font-size="40" font-weight="bold">44</text><path d="M37 144 h55" stroke="#53e0d4" stroke-width="3"/><rect x="264" y="49" width="232" height="108" rx="10" fill="#111f2e" stroke="#2d4454"/><text x="277" y="78" fill="#a9c5d2" font-family="monospace" font-size="12">OPEN UPSTREAM PRs</text><text x="277" y="132" fill="#f0f6ff" font-family="sans-serif" font-size="40" font-weight="bold">13</text><path d="M277 144 h55" stroke="#53e0d4" stroke-width="3"/><rect x="504" y="49" width="232" height="108" rx="10" fill="#111f2e" stroke="#2d4454"/><text x="517" y="78" fill="#a9c5d2" font-family="monospace" font-size="12">MERGED UPSTREAM PRs</text><text x="517" y="132" fill="#f0f6ff" font-family="sans-serif" font-size="40" font-weight="bold">0</text><path d="M517 144 h55" stroke="#53e0d4" stroke-width="3"/><rect x="744" y="49" width="232" height="108" rx="10" fill="#111f2e" stroke="#2d4454"/><text x="757" y="78" fill="#a9c5d2" font-family="monospace" font-size="12">CLOSED UNMERGED</text><text x="757" y="132" fill="#f0f6ff" font-family="sans-serif" font-size="40" font-weight="bold">0</text><path d="M757 144 h55" stroke="#53e0d4" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="1200" height="364" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub activity through 12 Dec 2026</title>
+<desc id="desc">44 public repositories including forks. This year, 109 distinct commits authored on default branches of my public non-forks and 13 public pull requests opened in 8 external repositories. Dates in India Standard Time.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0d161c"/><stop offset="1" stop-color="#0a1017"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#CAFF58"/><stop offset="1" stop-color="#81c552"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72EBF5"/><stop offset="1" stop-color="#30abc9"/></linearGradient></defs>
+<style>text{font-family:Menlo,Consolas,'Liberation Mono',monospace}.value{font-family:Inter,Arial,sans-serif;font-size:60px;font-weight:700;letter-spacing:-2px}.bar{transform-origin:0 300px;animation:grow .8s cubic-bezier(.2,.7,.4,1) backwards}@keyframes grow{from{transform:scaleY(.02)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="364" rx="22" fill="url(#bg)"/>
+<path d="M42 66H1158 M42 300H1158" stroke="#35434e" stroke-width="1.4"/>
+<path d="M44 35h11l5-11 10 26 8-15h12" fill="none" stroke="#CAFF58" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="107" y="44" font-size="23" text-anchor="start" fill="#F4F9F7" letter-spacing="2">GITHUB ACTIVITY</text>
+<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  12 DEC 2026</text>
+<text x="43" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">44</text>
+<text x="43" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Public repos</text>
+<path d="M301 92v77" stroke="#34434c" stroke-width="1.5"/>
+<text x="336" y="134" font-size="60" text-anchor="start" fill="#CAFF58" class="value">109</text>
+<text x="336" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Commits</text>
+<path d="M594 92v77" stroke="#34434c" stroke-width="1.5"/>
+<text x="629" y="134" font-size="60" text-anchor="start" fill="#72EBF5" class="value">13</text>
+<text x="629" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >External PRs</text>
+<path d="M887 92v77" stroke="#34434c" stroke-width="1.5"/>
+<text x="922" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">8</text>
+<text x="922" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Upstream repos</text>
+<text x="83" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jan</text>
+<rect class="bar" style="animation-delay:0.055s" x="54" y="291.82" width="58" height="8.18" rx="1.8" fill="url(#c)"><title>Jan | 3 commits</title></rect>
+<text x="83" y="281.82" font-size="20" text-anchor="middle" fill="#F4F9F7" >3</text>
+<text x="177" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Feb</text>
+<rect class="bar" style="animation-delay:0.110s" x="148" y="231.82" width="58" height="68.18" rx="1.8" fill="url(#c)"><title>Feb | 25 commits</title></rect>
+<text x="177" y="221.82" font-size="20" text-anchor="middle" fill="#F4F9F7" >25</text>
+<text x="271" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Mar</text>
+<rect class="bar" style="animation-delay:0.165s" x="242" y="210.00" width="58" height="90.0" rx="1.8" fill="url(#c)"><title>Mar | 33 commits</title></rect>
+<text x="271" y="200.0" font-size="20" text-anchor="middle" fill="#F4F9F7" >33</text>
+<text x="365" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Apr</text>
+<rect class="bar" style="animation-delay:0.220s" x="336" y="278.18" width="58" height="21.82" rx="1.8" fill="url(#c)"><title>Apr | 8 commits</title></rect>
+<text x="365" y="268.18" font-size="20" text-anchor="middle" fill="#F4F9F7" >8</text>
+<text x="459" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >May</text>
+<rect class="bar" style="animation-delay:0.275s" x="430" y="291.82" width="58" height="8.18" rx="1.8" fill="url(#c)"><title>May | 3 commits</title></rect>
+<text x="459" y="281.82" font-size="20" text-anchor="middle" fill="#F4F9F7" >3</text>
+<text x="553" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jun</text>
+<rect class="bar" style="animation-delay:0.330s" x="524" y="294.55" width="58" height="5.45" rx="1.8" fill="url(#c)"><title>Jun | 2 commits</title></rect>
+<text x="553" y="284.55" font-size="20" text-anchor="middle" fill="#F4F9F7" >2</text>
+<text x="647" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jul</text>
+<path d="M627 299h40" stroke="#576973" stroke-width="2"/>
+<text x="741" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Aug</text>
+<path d="M721 299h40" stroke="#576973" stroke-width="2"/>
+<text x="835" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Sep</text>
+<path d="M815 299h40" stroke="#576973" stroke-width="2"/>
+<text x="929" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Oct</text>
+<rect class="bar" style="animation-delay:0.550s" x="900" y="286.36" width="58" height="13.64" rx="1.8" fill="url(#c)"><title>Oct | 5 commits</title></rect>
+<text x="929" y="276.36" font-size="20" text-anchor="middle" fill="#F4F9F7" >5</text>
+<text x="1023" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Nov</text>
+<rect class="bar" style="animation-delay:0.605s" x="994" y="218.18" width="58" height="81.82" rx="1.8" fill="url(#c)"><title>Nov | 30 commits</title></rect>
+<text x="1023" y="208.18" font-size="20" text-anchor="middle" fill="#F4F9F7" >30</text>
+<text x="1117" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Dec</text>
+<rect class="bar" style="animation-delay:0.660s" x="1088" y="264.55" width="58" height="35.45" rx="1.8" fill="url(#p)"><title>Dec | 13 external PRs</title></rect>
+<text x="1117" y="254.55" font-size="20" text-anchor="middle" fill="#F4F9F7" >13</text>
+</svg>
