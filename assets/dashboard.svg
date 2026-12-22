@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="1200" height="364" role="img" aria-labelledby="title desc">
-<title id="title">Public GitHub activity through 21 Dec 2026</title>
-<desc id="desc">54 public repositories including forks. This year, 112 distinct commits authored on default branches of my public non-forks and 19 public pull requests opened in 12 external repositories. Dates in India Standard Time.</desc>
+<title id="title">Public GitHub activity through 22 Dec 2026</title>
+<desc id="desc">55 public repositories including forks. This year, 112 distinct commits authored on default branches of my public non-forks and 20 public pull requests opened in 13 external repositories. Dates in India Standard Time.</desc>
 <defs><linearGradient id="bg"><stop stop-color="#0d161c"/><stop offset="1" stop-color="#0a1017"/></linearGradient>
 <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#CAFF58"/><stop offset="1" stop-color="#81c552"/></linearGradient>
 <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72EBF5"/><stop offset="1" stop-color="#30abc9"/></linearGradient></defs>
@@ -9,17 +9,17 @@
 <path d="M42 66H1158 M42 300H1158" stroke="#35434e" stroke-width="1.4"/>
 <path d="M44 35h11l5-11 10 26 8-15h12" fill="none" stroke="#CAFF58" stroke-width="3.5" stroke-linejoin="round"/>
 <text x="107" y="44" font-size="23" text-anchor="start" fill="#F4F9F7" letter-spacing="2">GITHUB ACTIVITY</text>
-<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  21 DEC 2026</text>
-<text x="43" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">54</text>
+<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  22 DEC 2026</text>
+<text x="43" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">55</text>
 <text x="43" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Public repos</text>
 <path d="M301 92v77" stroke="#34434c" stroke-width="1.5"/>
 <text x="336" y="134" font-size="60" text-anchor="start" fill="#CAFF58" class="value">112</text>
 <text x="336" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Commits</text>
 <path d="M594 92v77" stroke="#34434c" stroke-width="1.5"/>
-<text x="629" y="134" font-size="60" text-anchor="start" fill="#72EBF5" class="value">19</text>
+<text x="629" y="134" font-size="60" text-anchor="start" fill="#72EBF5" class="value">20</text>
 <text x="629" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >External PRs</text>
 <path d="M887 92v77" stroke="#34434c" stroke-width="1.5"/>
-<text x="922" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">12</text>
+<text x="922" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">13</text>
 <text x="922" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Upstream repos</text>
 <text x="83" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jan</text>
 <rect class="bar" style="animation-delay:0.055s" x="54" y="291.82" width="58" height="8.18" rx="1.8" fill="url(#c)"><title>Jan | 3 commits</title></rect>
@@ -53,6 +53,6 @@
 <text x="1023" y="216.36" font-size="20" text-anchor="middle" fill="#F4F9F7" >27</text>
 <text x="1117" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Dec</text>
 <rect class="bar" style="animation-delay:0.660s" x="1088" y="272.73" width="58" height="27.27" rx="1.8" fill="url(#c)"><title>Dec | 10 commits</title></rect>
-<rect class="bar" style="animation-delay:0.660s" x="1088" y="220.91" width="58" height="51.82" rx="1.8" fill="url(#p)"><title>Dec | 19 external PRs</title></rect>
-<text x="1117" y="210.91" font-size="20" text-anchor="middle" fill="#F4F9F7" >29</text>
+<rect class="bar" style="animation-delay:0.660s" x="1088" y="218.18" width="58" height="54.55" rx="1.8" fill="url(#p)"><title>Dec | 20 external PRs</title></rect>
+<text x="1117" y="208.18" font-size="20" text-anchor="middle" fill="#F4F9F7" >30</text>
 </svg>
