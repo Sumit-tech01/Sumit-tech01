@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="1200" height="364" role="img" aria-labelledby="title desc">
-<title id="title">Public GitHub activity through 22 Dec 2026</title>
+<title id="title">Public GitHub activity through 23 Dec 2026</title>
 <desc id="desc">55 public repositories including forks. This year, 112 distinct commits authored on default branches of my public non-forks and 20 public pull requests opened in 13 external repositories. Dates in India Standard Time.</desc>
 <defs><linearGradient id="bg"><stop stop-color="#0d161c"/><stop offset="1" stop-color="#0a1017"/></linearGradient>
 <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#CAFF58"/><stop offset="1" stop-color="#81c552"/></linearGradient>
@@ -9,7 +9,7 @@
 <path d="M42 66H1158 M42 300H1158" stroke="#35434e" stroke-width="1.4"/>
 <path d="M44 35h11l5-11 10 26 8-15h12" fill="none" stroke="#CAFF58" stroke-width="3.5" stroke-linejoin="round"/>
 <text x="107" y="44" font-size="23" text-anchor="start" fill="#F4F9F7" letter-spacing="2">GITHUB ACTIVITY</text>
-<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  22 DEC 2026</text>
+<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  23 DEC 2026</text>
 <text x="43" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">55</text>
 <text x="43" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Public repos</text>
 <path d="M301 92v77" stroke="#34434c" stroke-width="1.5"/>
