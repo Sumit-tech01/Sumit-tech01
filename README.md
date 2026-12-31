@@ -26,14 +26,14 @@ I enjoy investigating what happens when a system fails between two apparently su
 
 ## Open source
 
-| 38 | 13 | 22 | 25 |
+| 38 | 14 | 21 | 25 |
 | :---: | :---: | :---: | :---: |
 | Upstream PRs opened | **Merged upstream (including maintainer landing)** | Open upstream PRs | External repositories |
 
-| 100 repositories (73 public) | 2 public upstream bug reports | 3 upstream PRs closed without merge |
-| :---: | :---: | :---: |
+| 100 repositories (73 public) | 53 total PRs (22 merged) | 2 public upstream bug reports | 3 upstream PRs closed without merge |
+| :---: | :---: | :---: | :---: |
 
-<sub>Verified GitHub snapshot: 31 December 2026. Public repositories include forks; upstream PRs exclude my own repositories. GitHub marked 13 upstream PRs merged: 12 directly and slop-check #1047 landed through maintainer PR #1049. Open PRs are proposals, not accepted fixes. <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ASumit-tech01+-user%3ASumit-tech01&amp;type=pullrequests">Check current PR status ↗</a></sub>
+<sub>Verified GitHub snapshot: 31 December 2026. Public repositories include forks; upstream PRs exclude my own repositories. GitHub marked 22 PRs merged overall: 14 upstream and 8 in my own repositories. Of the 14 upstream merges, 13 merged directly and slop-check #1047 landed through maintainer PR #1049. Open PRs are proposals, not accepted fixes. <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ASumit-tech01+-user%3ASumit-tech01&amp;type=pullrequests">Check current PR status ↗</a></sub>
 
 ### Merged contributions
 
@@ -52,6 +52,7 @@ I enjoy investigating what happens when a system fails between two apparently su
 | [TesterKit #384](https://github.com/pragmatest-dev/testerkit/pull/384) | Clarify safe wiring readings and run-history guidance in documentation. | Merged |
 | [Microsoft FreeHand #1149](https://github.com/microsoft/FreeHand/pull/1149) | Preserve literal image labels in terminal history. | Merged |
 | [slop-check #1047](https://github.com/tisankanj/slop-check/pull/1047) | Explain configured custom rules; maintainer retained my commits in the landing PR. | [Landed via #1049](https://github.com/tisankanj/slop-check/pull/1049) |
+| [OpenModelRouter #12](https://github.com/Zacaria/openmodelrouter/pull/12) | Return HTTP 502 for failed command route decisions instead of incorrectly rejecting valid proxy requests with 400; 19 focused local tests passed. | Merged |
 
 ### Engineering highlights in review
 
@@ -59,7 +60,6 @@ I enjoy investigating what happens when a system fails between two apparently su
 - **[AWS Durable Execution SDK Python #1019](https://github.com/aws/aws-durable-execution-sdk-python/pull/1019):** suppress redundant terminal-step replay spans. Addressed maintainer feedback; 701 targeted telemetry and replay tests passed.
 - **[Microsoft Durable Task Python #393](https://github.com/microsoft/durabletask-python/pull/393):** preserve client recovery failure streaks through expected long-poll deadlines. Added regression tests and updated three package changelogs.
 - **[Cloudflare AI Gateway #709](https://github.com/cloudflare/ai/pull/709):** send the correct token-limit parameter for reasoning models without changing unrelated providers or explicit overrides. 57 provider tests passed locally.
-- **[OpenModelRouter #12](https://github.com/Zacaria/openmodelrouter/pull/12):** return an HTTP 502 for failed command route decisions instead of treating valid proxy requests as invalid. 19 focused local tests passed; upstream review remains pending.
 - **[TravelPlanner #116](https://github.com/NxtLabTech/TravelPlanner/pull/116):** separate a successful activity save from itinerary refresh failure; 50 backend and 15 frontend tests passed locally. [#119](https://github.com/NxtLabTech/TravelPlanner/pull/119) places duplicate detection and insertion in one transaction.
 
 ### Complete upstream PR index
@@ -93,7 +93,7 @@ I enjoy investigating what happens when a system fails between two apparently su
 | **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** | [#1047](https://github.com/tisankanj/slop-check/pull/1047) Landed via [#1049](https://github.com/tisankanj/slop-check/pull/1049) |
 | **[turki013/seniords](https://github.com/turki013/seniords)** | [#13](https://github.com/turki013/seniords/pull/13) Merged · [#11](https://github.com/turki013/seniords/pull/11) Merged |
 | **[Veer376/browser-sense](https://github.com/Veer376/browser-sense)** | [#45](https://github.com/Veer376/browser-sense/pull/45) Merged |
-| **[Zacaria/openmodelrouter](https://github.com/Zacaria/openmodelrouter)** | [#12](https://github.com/Zacaria/openmodelrouter/pull/12) Open |
+| **[Zacaria/openmodelrouter](https://github.com/Zacaria/openmodelrouter)** | [#12](https://github.com/Zacaria/openmodelrouter/pull/12) Merged |
 
 </details>
 
