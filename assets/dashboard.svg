@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="1200" height="364" role="img" aria-labelledby="title desc">
-<title id="title">Public GitHub activity through 31 Dec 2026</title>
-<desc id="desc">73 public repositories including forks. This year, 148 distinct commits authored on default branches of my public non-forks and 38 public pull requests opened in 25 external repositories. Dates in India Standard Time.</desc>
+<title id="title">Public GitHub activity through 01 Jan 2027</title>
+<desc id="desc">73 public repositories including forks. This year, 0 distinct commits authored on default branches of my public non-forks and 2 public pull requests opened in 2 external repositories. Dates in India Standard Time.</desc>
 <defs><linearGradient id="bg"><stop stop-color="#0d161c"/><stop offset="1" stop-color="#0a1017"/></linearGradient>
 <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#CAFF58"/><stop offset="1" stop-color="#81c552"/></linearGradient>
 <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72EBF5"/><stop offset="1" stop-color="#30abc9"/></linearGradient></defs>
@@ -9,50 +9,30 @@
 <path d="M42 66H1158 M42 300H1158" stroke="#35434e" stroke-width="1.4"/>
 <path d="M44 35h11l5-11 10 26 8-15h12" fill="none" stroke="#CAFF58" stroke-width="3.5" stroke-linejoin="round"/>
 <text x="107" y="44" font-size="23" text-anchor="start" fill="#F4F9F7" letter-spacing="2">GITHUB ACTIVITY</text>
-<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  31 DEC 2026</text>
+<text x="1156" y="44" font-size="22" text-anchor="end" fill="#B0C5CF" >01 JAN  –  01 JAN 2027</text>
 <text x="43" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">73</text>
 <text x="43" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Public repos</text>
 <path d="M301 92v77" stroke="#34434c" stroke-width="1.5"/>
-<text x="336" y="134" font-size="60" text-anchor="start" fill="#CAFF58" class="value">148</text>
+<text x="336" y="134" font-size="60" text-anchor="start" fill="#CAFF58" class="value">0</text>
 <text x="336" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Commits</text>
 <path d="M594 92v77" stroke="#34434c" stroke-width="1.5"/>
-<text x="629" y="134" font-size="60" text-anchor="start" fill="#72EBF5" class="value">38</text>
+<text x="629" y="134" font-size="60" text-anchor="start" fill="#72EBF5" class="value">2</text>
 <text x="629" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >External PRs</text>
 <path d="M887 92v77" stroke="#34434c" stroke-width="1.5"/>
-<text x="922" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">25</text>
+<text x="922" y="134" font-size="60" text-anchor="start" fill="#F4F9F7" class="value">2</text>
 <text x="922" y="167" font-size="23" text-anchor="start" fill="#B0C5CF" >Upstream repos</text>
 <text x="83" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jan</text>
-<rect class="bar" style="animation-delay:0.055s" x="54" y="296.79" width="58" height="3.21" rx="1.8" fill="url(#c)"><title>Jan | 3 commits</title></rect>
-<text x="83" y="286.79" font-size="20" text-anchor="middle" fill="#F4F9F7" >3</text>
-<text x="177" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Feb</text>
-<rect class="bar" style="animation-delay:0.110s" x="148" y="276.43" width="58" height="23.57" rx="1.8" fill="url(#c)"><title>Feb | 22 commits</title></rect>
-<text x="177" y="266.43" font-size="20" text-anchor="middle" fill="#F4F9F7" >22</text>
-<text x="271" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Mar</text>
-<rect class="bar" style="animation-delay:0.165s" x="242" y="264.64" width="58" height="35.36" rx="1.8" fill="url(#c)"><title>Mar | 33 commits</title></rect>
-<text x="271" y="254.64" font-size="20" text-anchor="middle" fill="#F4F9F7" >33</text>
-<text x="365" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Apr</text>
-<rect class="bar" style="animation-delay:0.220s" x="336" y="291.43" width="58" height="8.57" rx="1.8" fill="url(#c)"><title>Apr | 8 commits</title></rect>
-<text x="365" y="281.43" font-size="20" text-anchor="middle" fill="#F4F9F7" >8</text>
-<text x="459" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >May</text>
-<rect class="bar" style="animation-delay:0.275s" x="430" y="296.79" width="58" height="3.21" rx="1.8" fill="url(#c)"><title>May | 3 commits</title></rect>
-<text x="459" y="286.79" font-size="20" text-anchor="middle" fill="#F4F9F7" >3</text>
-<text x="553" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jun</text>
-<rect class="bar" style="animation-delay:0.330s" x="524" y="297.86" width="58" height="2.14" rx="1.8" fill="url(#c)"><title>Jun | 2 commits</title></rect>
-<text x="553" y="287.86" font-size="20" text-anchor="middle" fill="#F4F9F7" >2</text>
-<text x="647" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Jul</text>
-<path d="M627 299h40" stroke="#576973" stroke-width="2"/>
-<text x="741" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Aug</text>
-<path d="M721 299h40" stroke="#576973" stroke-width="2"/>
-<text x="835" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Sep</text>
-<path d="M815 299h40" stroke="#576973" stroke-width="2"/>
-<text x="929" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Oct</text>
-<rect class="bar" style="animation-delay:0.550s" x="900" y="295.71" width="58" height="4.29" rx="1.8" fill="url(#c)"><title>Oct | 4 commits</title></rect>
-<text x="929" y="285.71" font-size="20" text-anchor="middle" fill="#F4F9F7" >4</text>
-<text x="1023" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Nov</text>
-<rect class="bar" style="animation-delay:0.605s" x="994" y="271.07" width="58" height="28.93" rx="1.8" fill="url(#c)"><title>Nov | 27 commits</title></rect>
-<text x="1023" y="261.07" font-size="20" text-anchor="middle" fill="#F4F9F7" >27</text>
-<text x="1117" y="338" font-size="21" text-anchor="middle" fill="#B0C5CF" >Dec</text>
-<rect class="bar" style="animation-delay:0.660s" x="1088" y="250.71" width="58" height="49.29" rx="1.8" fill="url(#c)"><title>Dec | 46 commits</title></rect>
-<rect class="bar" style="animation-delay:0.660s" x="1088" y="210.00" width="58" height="40.71" rx="1.8" fill="url(#p)"><title>Dec | 38 external PRs</title></rect>
-<text x="1117" y="200.0" font-size="20" text-anchor="middle" fill="#F4F9F7" >84</text>
+<rect class="bar" style="animation-delay:0.055s" x="54" y="210.00" width="58" height="90.0" rx="1.8" fill="url(#p)"><title>Jan | 2 external PRs</title></rect>
+<text x="83" y="200.0" font-size="20" text-anchor="middle" fill="#F4F9F7" >2</text>
+<text x="177" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Feb</text>
+<text x="271" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Mar</text>
+<text x="365" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Apr</text>
+<text x="459" y="338" font-size="21" text-anchor="middle" fill="#61707c" >May</text>
+<text x="553" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Jun</text>
+<text x="647" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Jul</text>
+<text x="741" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Aug</text>
+<text x="835" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Sep</text>
+<text x="929" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Oct</text>
+<text x="1023" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Nov</text>
+<text x="1117" y="338" font-size="21" text-anchor="middle" fill="#61707c" >Dec</text>
 </svg>
